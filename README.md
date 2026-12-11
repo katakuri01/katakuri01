@@ -1,16 +1,24 @@
-## Hi there 👋
+# Katakuri 👋
 
-<!--
-**katakuri01/katakuri01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student in Yemen. I build desktop software with C# and .NET.
 
-Here are some ideas to get you started:
+**What I'm building**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **KATA System** — an Arabic desktop ERP for warehouses, sales, purchasing and accounting. C#, .NET 10, WPF + MVVM, EF Core, SQL Server. Shared repo: [oso81/katasystem](https://github.com/oso81/katasystem).
+
+**Toolbox**
+
+```text
+Languages   C# · C++ · Dart
+Frameworks  .NET · WPF (MVVM) · Flutter
+Data        EF Core · SQL Server
+Tools       Git · Visual Studio
+```
+
+**Currently**
+
+- Building out KATA System phase by phase: database, users and permissions, accounting
+
+---
+
+طالب علوم حاسوب من اليمن. أبني برامج سطح المكتب بـ C# وWPF.
